@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "name": "razorpay",
+      "type": "org.example.uberbookingservice.config.RazorpayProperties",
+      "sourceType": "org.example.uberbookingservice.config.RazorpayProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "razorpay.currency",
+      "type": "java.lang.String",
+      "sourceType": "org.example.uberbookingservice.config.RazorpayProperties"
+    },
+    {
+      "name": "razorpay.key-id",
+      "type": "java.lang.String",
+      "sourceType": "org.example.uberbookingservice.config.RazorpayProperties"
+    },
+    {
+      "name": "razorpay.key-secret",
+      "type": "java.lang.String",
+      "sourceType": "org.example.uberbookingservice.config.RazorpayProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
